@@ -1,0 +1,1 @@
+{ "name": "spellcheck", "version": "0.1.0", "description": "Underlines misspelled words in the prompt box as you type, using the macOS spell checker" }

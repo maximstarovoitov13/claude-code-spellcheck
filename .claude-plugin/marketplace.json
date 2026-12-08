@@ -1,0 +1,5 @@
+{
+  "name": "claude-code-spellcheck",
+  "owner": { "name": "Maxim Starovoitov" },
+  "plugins": [{ "name": "spellcheck", "source": "./" }]
+}
